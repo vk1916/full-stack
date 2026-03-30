@@ -1,7 +1,7 @@
 import axios from "axios";
 import { getToken } from "./AuthService"; // AuthService se getToken import karein
 
-const REST_API_BASE_URL = 'http://localhost:8080/api/employees';
+const REST_API_BASE_URL = 'https://ems2-backend-vk.onrender.com/api/employees';
 
 // 🌟 Ye Interceptor har API call se pehle Token add kar dega
 axios.interceptors.request.use(function (config) {
