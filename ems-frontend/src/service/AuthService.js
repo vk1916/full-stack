@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const AUTH_REST_API_BASE_URL = "http://localhost:8080/api/auth";
+const AUTH_REST_API_BASE_URL = "https://ems2-backend-vk.onrender.com/api/auth";
 
 // Login API Call
 export const loginAPICall = (usernameOrEmail, password) => 
